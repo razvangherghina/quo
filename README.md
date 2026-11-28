@@ -32,6 +32,13 @@ Quo's.
 - `vectors/`: `HARNESS.md`, those requests in full, and
   `arithmetic.json`, the six algorithms against their own standards,
   and `link.json`, links of `LINK.md` as a reader reads them.
+- `VISION.md`: what Quo is for, and what it refuses so that it holds for
+  decades.
+- `CASES.md`: the cases Quo stands in today, and how a new case enters.
+- `PROPOSALS.md`: how a proposal to Quo is judged, and each one denied,
+  with its reasons and what would open it again.
+- `RELEASES.md`: each release of Quo, newest first. A release is the tag
+  `v<version>` of this repository, and every document is read at its tag.
 - `examples/go`, `examples/zig`, `examples/python`, `examples/javascript`,
   `examples/rust`: kits in several languages, each written cold from these
   documents, each one example among equals. None is a reference. Each
